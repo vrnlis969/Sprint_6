@@ -1,11 +1,11 @@
-package tests;
+package ru.praktikum_services.sprint6.tests;
 
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.Arguments;
 import org.junit.jupiter.params.provider.MethodSource;
-import pages.MainPage;
-import pages.OrderPage;
+import ru.praktikum_services.sprint6.pages.MainPage;
+import ru.praktikum_services.sprint6.pages.OrderPage;
 import java.util.stream.Stream;
 import static org.junit.jupiter.api.Assertions.*;
 
@@ -15,7 +15,7 @@ import static org.junit.jupiter.api.Assertions.*;
  * и двумя точками входа (верхняя и нижняя кнопки)
  */
 @DisplayName("Тесты флоу оформления заказа самоката")
-public class OrderParametrizedTest extends BaseTest {
+public class OrderParametrizedTest extends ru.praktikum_services.sprint6.tests.BaseTest {
 
     /**
      * Предоставляет тестовые данные для параметризации

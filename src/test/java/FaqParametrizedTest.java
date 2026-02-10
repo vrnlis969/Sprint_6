@@ -1,12 +1,12 @@
-package tests;
+package ru.praktikum_services.sprint6.tests;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.Arguments;
 import org.junit.jupiter.params.provider.MethodSource;
-import pages.MainPage;
-import tests.testdata.FaqTestData;
+import ru.praktikum_services.sprint6.pages.MainPage;
+import ru.praktikum_services.sprint6.tests.FaqTestData;
 import java.util.stream.Stream;
 import static org.junit.jupiter.api.Assertions.*;
 
@@ -15,7 +15,7 @@ import static org.junit.jupiter.api.Assertions.*;
  * Проверяет, что при клике на вопрос открывается соответствующий ответ
  */
 @DisplayName("Параметризованные тесты для аккордеона")
-public class FaqParametrizedTest extends BaseTest {
+public class FaqParametrizedTest extends ru.praktikum_services.sprint6.tests.BaseTest {
 
     private MainPage mainPage;
 

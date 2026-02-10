@@ -1,4 +1,4 @@
-package tests.testdata;
+package ru.praktikum_services.sprint6.tests;
 
 import java.util.Arrays;
 import java.util.List;

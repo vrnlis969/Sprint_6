@@ -1,4 +1,4 @@
-package tests;
+package ru.praktikum_services.sprint6.tests;
 
 import io.github.bonigarcia.wdm.WebDriverManager;
 import org.junit.jupiter.api.AfterEach;

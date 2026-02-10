@@ -1,4 +1,4 @@
-package pages;
+package ru.praktikum_services.sprint6.pages;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
