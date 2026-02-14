@@ -1,4 +1,4 @@
-package tests.testdata;
+package ru.praktikum_services.scooter.tests;
 
 /**
  * Тестовые данные для оформления заказа самоката
