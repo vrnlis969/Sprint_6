@@ -1,4 +1,4 @@
-package ru.praktikum_services.sprint6.tests;
+package ru.praktikum_services.scooter.tests;
 
 import java.util.Arrays;
 import java.util.List;

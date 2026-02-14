@@ -1,4 +1,4 @@
-package ru.praktikum_services.sprint6.pages;
+package ru.praktikum_services.scooter.pages;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.JavascriptExecutor;
